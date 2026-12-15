@@ -1,4 +1,6 @@
 # PathSnap: Distributed Map-Matching & Route Reconstruction
+
+See the [implementation guide](docs/IMPLEMENTATION.md) for the file structure and a walkthrough of the code.
 **UE24CS352A: Machine Learning Hackathon | PES University**  
 **Team Number:** PT-045  
 
